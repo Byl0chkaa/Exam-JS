@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="style-main.css">
+    <link rel="stylesheet" href="style-0-480.css">
+    <link rel="stylesheet" href="style-481-768.css">
+    <link rel="stylesheet" href="style-769-1279.css">
+    <title>Test 1</title>
+</head>
+<body>
+<div id="all-page">
+    <div id="container">
+        <form id="form">
+            <div id="inputSection">
+                <h3>Test</h3>
+                <label>Name/Value Pair
+                    <input type="text" name="Name/Value Pair" placeholder="Enter your Name/Value Pair">
+                </label>
+
+                <label for="result"> Name/Value Pair List
+                    <textarea id="result" rows="15" cols="40"></textarea>
+                </label>
+            </div>
+            <div id="buttons">
+                <button id="add" type="submit">Add</button>
+                <button id="sortName" type="submit">Sort by Name</button>
+                <button id="sortValue" type="submit">Sort by Value</button>
+                <button id="delete" type="submit">Delete</button>
+            </div>
+        </form>
+    </div>
+</div>
+<script src="main.js"></script>
+</body>
+</html>

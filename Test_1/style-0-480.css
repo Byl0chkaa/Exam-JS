@@ -1,0 +1,41 @@
+@media screen and (max-width: 480px){
+    #container{
+        width: 55%;
+        height: 38%;
+        padding: 10px;
+    }
+
+    #buttons {
+        gap: 8px;
+        margin-left: 5px;
+        margin-top: 59px;
+        width: 60px;
+    }
+
+    #buttons #add{
+        margin-bottom: 15px;
+        font-size: 9px;
+    }
+
+    #buttons #delete{
+        margin-top: 20px;
+        font-size: 9px;
+    }
+    #buttons #sortName{
+        font-size: 8px;
+    }
+    #buttons #sortValue{
+        font-size: 8px;
+    }
+
+    textarea{
+        height: 50%;
+        resize: none;
+    }
+    label{
+        font-size: 12px;
+    }
+    #inputSection input[type="text"]::placeholder{
+        font-size: 9px;
+    }
+}
